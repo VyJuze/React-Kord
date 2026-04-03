@@ -1,0 +1,12 @@
+src/
+node_modules/
+coverage/
+
+.github/
+
+vitest.config.ts
+vite.config.ts
+tsconfig.json
+
+README.es.md
+AGENTS.md
