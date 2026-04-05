@@ -27,6 +27,10 @@ export function useShortcuts(entries: ShortcutEntry[]): void {
   }, [compiledEntries]);
 
   useEffect(() => {
+    if (typeof window === "undefined") {
+      return;
+    }
+
     const onKeyDown: EventListener = (rawEvent) => {
       if (!(rawEvent instanceof KeyboardEvent)) {
         return;
